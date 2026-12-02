@@ -30,6 +30,10 @@ Le projet utilise **dbt Core et DuckDB** pour construire une architecture de tra
 
 ## Architecture du projet
 
+### Architecture dbt – Lineage Graph
+
+![Architecture dbt](images/lineage.png)
+
 Le pipeline repose sur une architecture en trois couches :
 
 ### 1. Staging
