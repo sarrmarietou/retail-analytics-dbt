@@ -1,0 +1,501 @@
+customer_id,customer_name,city,country,customer_segment,registration_date
+1,Alexandre Traore,Moulin,France,Particulier,2024-08-02
+2,Yves Traore,Fernandeznec,France,Particulier,2024-01-05
+3,Franck Rey,MarionVille,France,Professionnel,2025-08-08
+4,Paulette Vasseur-Pons,Lopes-sur-Robert,France,Particulier,2026-03-12
+5,Marcel Leblanc,Meyer,France,Particulier,2024-07-24
+6,Caroline Morin,Pereiraboeuf,France,Particulier,2026-06-17
+7,Julie Bertrand du Regnier,Sainte Édouard-la-Forêt,France,Particulier,2026-05-29
+8,Maryse Verdier de la Fischer,Saint Margaud-sur-Mer,France,Particulier,2026-03-28
+9,Gabriel Roussel,Lopesdan,France,Professionnel,2025-10-28
+10,Corinne Lemaître,Lacroix,France,Particulier,2025-12-05
+11,Thibaut Bousquet,Joubert,France,Particulier,2026-02-08
+12,Nicolas Gillet,Riou,France,Particulier,2025-12-25
+13,Zacharie Germain-Lecoq,Saint Valentine,France,Particulier,2024-01-06
+14,Noémi Royer,Saint Hélèneboeuf,France,Particulier,2024-07-22
+15,Nicole Weiss,Meunier-la-Forêt,France,Particulier,2024-05-03
+16,Julie Letellier-Mary,Guillonnec,France,Particulier,2025-01-01
+17,Pierre Teixeira,Saint Frédéric-les-Bains,France,Professionnel,2025-10-19
+18,Anouk Collin,Godarddan,France,Particulier,2025-07-03
+19,Adrienne Bazin-Mace,Sainte Paulineboeuf,France,Professionnel,2024-04-02
+20,Constance De Sousa,Sainte Constance,France,Professionnel,2026-03-16
+21,Catherine Le Riou,Raynaud-sur-Mer,France,Particulier,2024-05-17
+22,Richard Merle,Martinboeuf,France,Particulier,2025-05-20
+23,Jules Le Gall,Boyer,France,Professionnel,2024-08-21
+24,Audrey-Aurélie Foucher,Muller-les-Bains,France,Professionnel,2024-04-20
+25,Danielle Aubry,Seguinnec,France,Professionnel,2026-10-23
+26,Émilie Delannoy-Langlois,Leconteboeuf,France,Particulier,2025-03-26
+27,Stéphanie de Hoarau,Andre,France,Particulier,2024-12-06
+28,Henriette-Geneviève Robert,Saint MichelBourg,France,Professionnel,2026-08-20
+29,Arnaude Buisson,Lopes,France,Particulier,2025-12-04
+30,Richard de la Ramos,Verdier-sur-Reynaud,France,Particulier,2024-08-24
+31,Odette Aubert,Saint Margauxnec,France,Professionnel,2024-12-24
+32,Suzanne Chauveau,Saint Charles,France,Particulier,2025-02-15
+33,Catherine Menard,Aubert,France,Professionnel,2025-07-11
+34,Marcel Vidal,Pinto,France,Professionnel,2024-08-31
+35,Matthieu Dias,Saint ManonVille,France,Professionnel,2026-10-29
+36,Émile Cordier-Vallée,Benoitnec,France,Particulier,2026-08-17
+37,Laurent Bernard,Aubrydan,France,Professionnel,2024-10-09
+38,Véronique Meyer-Aubert,Carpentier,France,Particulier,2026-10-28
+39,Anne-Margaux Boyer,Sainte Constance,France,Professionnel,2026-09-04
+40,Constance de Grégoire,Saint DanielBourg,France,Particulier,2025-12-11
+41,Luc Mathieu-Colas,Delorme,France,Professionnel,2025-09-13
+42,Audrey Humbert Le Bertin,Laroche,France,Professionnel,2026-01-24
+43,Gilles Delaunay-Payet,Albert,France,Particulier,2024-11-12
+44,Aimé Albert,Thibault-sur-Roussel,France,Particulier,2024-02-20
+45,Philippe Le Payet,Muller,France,Particulier,2026-07-22
+46,Lorraine Barbier,Devaux-la-Forêt,France,Particulier,2025-10-02
+47,Adrienne Le Dupré,Saint RémyBourg,France,Professionnel,2026-08-03
+48,Colette Maillard-Carre,Lacroix-sur-Wagner,France,Particulier,2024-12-11
+49,Philippe-Patrick Deschamps,Saint Luce,France,Particulier,2025-03-10
+50,Alphonse-Adrien Le Roux,Diaz,France,Particulier,2026-11-09
+51,Matthieu Courtois,GuilbertVille,France,Professionnel,2024-04-02
+52,Richard Da Silva,Guillon,France,Professionnel,2025-07-29
+53,Charlotte Dupont,Marchal,France,Professionnel,2026-08-13
+54,Joseph Lacroix,Martineau,France,Professionnel,2024-03-23
+55,Odette Legendre-Bouvet,Gomez,France,Particulier,2026-07-06
+56,Lucas Laurent,Gallet,France,Professionnel,2026-09-10
+57,Jeanne Da Costa,Boutin,France,Professionnel,2024-03-29
+58,Noël Louis,Jacques,France,Particulier,2024-12-19
+59,Frédéric Laurent-Delmas,Alexandre,France,Professionnel,2024-11-25
+60,Guillaume Marty,Alexandreboeuf,France,Particulier,2026-09-26
+61,Gilles Colin,Aubry-sur-Morel,France,Particulier,2024-03-29
+62,Marie Chauveau,Nguyen,France,Particulier,2025-09-26
+63,Céline du Verdier,Adam,France,Particulier,2024-01-19
+64,Adélaïde Dijoux,Torres-sur-Mer,France,Professionnel,2025-01-04
+65,Xavier Rémy,Bouvier-sur-Dupré,France,Professionnel,2026-06-18
+66,Philippe Ruiz du Millet,Grenier-la-Forêt,France,Professionnel,2025-07-31
+67,Marc du Labbé,Chauvet,France,Particulier,2025-08-16
+68,Adélaïde Bailly,Lacroix,France,Professionnel,2025-03-17
+69,Margot-Suzanne Pichon,Parent-sur-Mer,France,Particulier,2025-06-14
+70,Vincent Clément,Buisson,France,Particulier,2025-11-28
+71,Margaret Morin de la Maillet,Jean,France,Particulier,2026-05-03
+72,Alexandre Lambert,Ollivier,France,Professionnel,2025-10-01
+73,Michel Legros,Leclercq-sur-Wagner,France,Professionnel,2026-01-03
+74,Noémi Berger,Bègue,France,Professionnel,2025-12-24
+75,Marcel Vasseur,Grenier,France,Particulier,2025-06-21
+76,Roger Menard,Sainte Grégoiredan,France,Particulier,2025-12-02
+77,Margaud Faivre-Pichon,Fouquet-sur-Bodin,France,Professionnel,2025-03-13
+78,Sophie Leroux-Bernier,Lebreton-la-Forêt,France,Particulier,2026-03-04
+79,Raymond-Patrick Toussaint,Paris,France,Professionnel,2025-03-28
+80,Georges Maillard Le Julien,Faure-les-Bains,France,Professionnel,2024-05-15
+81,Colette Munoz,Andre,France,Professionnel,2025-02-28
+82,Suzanne Legros,Saint Victoire,France,Particulier,2025-03-06
+83,Aimée-Monique Martel,Sainte Théophile,France,Professionnel,2026-03-06
+84,Geneviève Coulon,Maillard,France,Particulier,2025-03-23
+85,Léon Marques,Ramos-les-Bains,France,Particulier,2026-06-10
+86,Thierry Joubert,Sainte Jeanne,France,Professionnel,2025-08-11
+87,Augustin Weiss,Dufourdan,France,Professionnel,2024-06-18
+88,Laurent-Isaac Lecomte,Milletboeuf,France,Professionnel,2026-03-15
+89,Laurence Chrétien,FleuryBourg,France,Professionnel,2025-04-30
+90,Anastasie Marty-Hubert,Saint OlivieVille,France,Particulier,2026-10-07
+91,Alain de la Dupuis,Reynaud,France,Particulier,2025-12-04
+92,Gabrielle-Suzanne Bonnin,Gosselin,France,Professionnel,2025-01-09
+93,Céline Merle de la Langlois,Saint Thierrynec,France,Particulier,2025-02-08
+94,Auguste de la Henry,Pottier,France,Particulier,2025-09-20
+95,Roland Dupont,Rossi,France,Particulier,2025-03-15
+96,Antoinette Guillou,Richard,France,Particulier,2026-06-20
+97,Catherine Lesage,Bousquet,France,Particulier,2026-08-05
+98,Colette Gay,Peron,France,Professionnel,2025-06-25
+99,Thibault-René Becker,Turpinnec,France,Particulier,2026-05-25
+100,Juliette-Margot Moulin,Sainte Catherine-sur-Mer,France,Professionnel,2026-03-03
+101,Monique-Maggie Leroy,Germain-les-Bains,France,Professionnel,2025-05-19
+102,Josette Leblanc,Godard,France,Professionnel,2026-01-08
+103,Roger-Aimé Blondel,Clément,France,Professionnel,2024-08-22
+104,Victoire Berthelot,Blot,France,Particulier,2025-05-06
+105,Sophie Durand,Sainte Matthieunec,France,Particulier,2025-12-29
+106,Vincent Blin Le Reynaud,Laporteboeuf,France,Professionnel,2025-03-12
+107,Margot Benard-Boutin,Dupuy-la-Forêt,France,Professionnel,2024-09-02
+108,Étienne Gomes,Saint Léon-sur-Mer,France,Particulier,2026-02-18
+109,Théodore-Rémy Godard,Roussel,France,Professionnel,2026-06-01
+110,Gabriel Alves de la Hernandez,Saint Robert,France,Professionnel,2024-01-20
+111,Robert Klein,Diaz,France,Particulier,2026-07-10
+112,Caroline Richard,Jacquet-sur-Lelièvre,France,Professionnel,2025-05-09
+113,Éléonore Roux,Martel,France,Particulier,2024-04-05
+114,Luc Marin,Saint Henri-les-Bains,France,Professionnel,2026-05-09
+115,Augustin Menard de Pascal,Seguin-sur-Mer,France,Particulier,2026-03-31
+116,Stéphanie Pichon,Pruvost,France,Particulier,2026-11-21
+117,Roland Legendre de Bourdon,Saint Lorraine-sur-Mer,France,Professionnel,2024-09-17
+118,Édouard Dupuis,Courtois,France,Particulier,2024-02-22
+119,Lucas Lebreton,Lelièvre-sur-Klein,France,Particulier,2024-01-06
+120,Guy Boutin du Guérin,Aubry,France,Professionnel,2026-04-13
+121,Élodie-Pauline Noël,Jean-les-Bains,France,Particulier,2026-08-23
+122,Auguste Lopez,Le Gall,France,Particulier,2025-09-14
+123,Louise-Sabine Denis,Lagarde-la-Forêt,France,Professionnel,2026-01-06
+124,Philippe-Richard Teixeira,FaureVille,France,Professionnel,2026-08-02
+125,Jeannine Michel,Saint MargotVille,France,Particulier,2026-12-01
+126,Sébastien-Alphonse Ledoux,Lelièvre,France,Particulier,2025-06-22
+127,Laurence Arnaud,Nguyen-sur-Bousquet,France,Professionnel,2026-05-12
+128,Noël Lévêque,Le Rouxboeuf,France,Professionnel,2025-12-05
+129,Jacques Bouchet,Hervénec,France,Particulier,2026-05-11
+130,Alex De Sousa-Blanc,Fleury,France,Particulier,2024-11-20
+131,Adélaïde Descamps,Pintonec,France,Particulier,2024-01-30
+132,Maryse du Toussaint,SamsonVille,France,Particulier,2024-07-12
+133,Christelle Hervé-Navarro,RivièreVille,France,Particulier,2026-11-02
+134,Isabelle Lacombe de la Langlois,Garcianec,France,Professionnel,2024-03-13
+135,Nicolas Lemaire,Didier,France,Particulier,2026-09-19
+136,Pierre Munoz Le Legros,Georges-sur-Mer,France,Particulier,2025-04-15
+137,Léon Aubert,Grégoire-sur-Letellier,France,Particulier,2026-07-22
+138,Guillaume Leleu,Leblanc-la-Forêt,France,Professionnel,2026-05-19
+139,Henri Coste du Gérard,Tanguydan,France,Particulier,2024-12-14
+140,Michelle Pineau-Lebrun,Rocher,France,Professionnel,2024-08-19
+141,Hortense Diallo,Bertrandboeuf,France,Professionnel,2026-02-25
+142,Nathalie Dupré,Costa,France,Particulier,2026-10-24
+143,Philippe Maury,Roussel,France,Particulier,2026-07-17
+144,Capucine Laine,Garcia-les-Bains,France,Professionnel,2025-02-23
+145,Auguste Lelièvre,Maillot,France,Professionnel,2025-10-15
+146,Audrey Boulanger,Gilletboeuf,France,Professionnel,2025-10-18
+147,Alex Maurice,Saint Louise-la-Forêt,France,Professionnel,2026-11-29
+148,Martin Perrin,Sainte Jacques-la-Forêt,France,Professionnel,2026-08-18
+149,Isaac Lefèvre,Pelletier,France,Particulier,2025-01-15
+150,Gérard Laporte,Moreno-les-Bains,France,Particulier,2024-06-05
+151,Thibault Weber,Normand-sur-Guillot,France,Particulier,2025-05-30
+152,Claire-Hortense Pinto,Jacques,France,Particulier,2024-09-06
+153,Nicolas Hervé,BarbierBourg,France,Professionnel,2025-03-30
+154,Lucy Riou,Blot-la-Forêt,France,Particulier,2025-04-15
+155,Eugène Jacob du Gautier,Weber,France,Particulier,2025-08-19
+156,Lucie-Lucie Simon,ParisVille,France,Particulier,2025-08-13
+157,Thibaut Vallet,Renault-sur-Mer,France,Particulier,2025-09-27
+158,Geneviève Bousquet,Legendre,France,Particulier,2024-09-01
+159,Thomas Pereira,Sainte Simone,France,Particulier,2025-03-29
+160,Mathilde-Christelle Robin,Millet,France,Particulier,2026-02-28
+161,Eugène Payet,Poulain-la-Forêt,France,Particulier,2026-05-30
+162,Olivier-William Letellier,Noël,France,Particulier,2025-04-28
+163,David Faivre,Labbé,France,Professionnel,2026-02-02
+164,Mathilde Robin,Garcia-la-Forêt,France,Particulier,2025-07-12
+165,Michèle Maillet,Mary,France,Particulier,2025-01-22
+166,Catherine Parent,Georges,France,Professionnel,2023-12-29
+167,Marguerite Bourdon-Louis,Sainte Martine-la-Forêt,France,Professionnel,2025-11-12
+168,Daniel Lambert,Sainte Clémence,France,Particulier,2024-04-07
+169,René Dufour-Chevallier,Lemaîtrenec,France,Particulier,2025-09-05
+170,Marc Bègue,Sainte Laetitianec,France,Professionnel,2026-09-26
+171,Alfred-Julien Carpentier,Hebert-sur-Mer,France,Particulier,2026-06-26
+172,Zacharie Tessier,Imbertboeuf,France,Professionnel,2024-02-06
+173,Étienne-Charles De Sousa,Saint LucyVille,France,Professionnel,2024-01-26
+174,Jacqueline Marchand,Leclerc-sur-Muller,France,Particulier,2026-05-29
+175,Françoise Coste-Fabre,Boulanger,France,Particulier,2026-03-29
+176,Adélaïde Baron de la Dumont,Deschamps-les-Bains,France,Particulier,2024-03-31
+177,Christophe Garcia,Gomez,France,Professionnel,2025-09-07
+178,Emmanuel Aubry,Saint Nicole,France,Professionnel,2025-03-07
+179,Arthur Ollivier,Merleboeuf,France,Professionnel,2025-06-16
+180,Maurice Gaudin,Bonneau,France,Professionnel,2024-01-18
+181,Madeleine du Weiss,Saint Christiane,France,Professionnel,2026-06-17
+182,Catherine Marin,LegrandBourg,France,Particulier,2024-11-19
+183,Arthur Marchand,Ferrand,France,Particulier,2025-10-25
+184,Marguerite Weber-Godard,Cousindan,France,Particulier,2025-06-08
+185,Capucine Boutin,Saint Auroredan,France,Professionnel,2026-08-01
+186,Maggie De Sousa,LegrosBourg,France,Professionnel,2024-11-08
+187,Joséphine Besson,Torres,France,Particulier,2026-09-08
+188,Benjamin Clément,Sainte Étienneboeuf,France,Particulier,2026-05-09
+189,Anne Coste-Guilbert,BoulangerBourg,France,Particulier,2025-02-24
+190,Anastasie Hervé,Langlois-sur-Benard,France,Particulier,2024-03-24
+191,Frédérique de la Descamps,HubertBourg,France,Professionnel,2024-12-19
+192,Michèle Noël-Ledoux,Baudry,France,Particulier,2024-08-05
+193,Alexandrie Raynaud,Leroy,France,Professionnel,2024-06-16
+194,Jean Marty de Arnaud,Moreno,France,Particulier,2025-11-21
+195,David Traore,Saint Océane,France,Professionnel,2025-07-05
+196,Paulette De Sousa,Barbier,France,Professionnel,2025-01-10
+197,Aurélie Roux,Barbier,France,Particulier,2026-03-07
+198,Yves Faure,Pichon,France,Particulier,2025-11-26
+199,Simone Legros,Fabre,France,Professionnel,2026-03-08
+200,Jérôme Perret,Sainte Margaretdan,France,Particulier,2025-07-01
+201,Alphonse Vasseur du Joseph,Saint Lucas,France,Particulier,2024-10-27
+202,Daniel Le Charpentier,Mathieu,France,Particulier,2023-12-10
+203,Diane Dumont,Rossi-sur-Mer,France,Particulier,2025-06-02
+204,Arnaude Chauvin,Sainte Alfred,France,Particulier,2025-04-18
+205,Hugues Bruneau,Baudrynec,France,Particulier,2026-01-17
+206,Luce Noël,Lefebvreboeuf,France,Professionnel,2024-06-07
+207,Suzanne Blot Le Blanc,Gautier-sur-Mer,France,Professionnel,2025-03-23
+208,Audrey Delaunay,Vallet,France,Professionnel,2024-12-08
+209,Denise Garnier,CouturierBourg,France,Particulier,2025-07-05
+210,Jérôme Le Petitjean,Huet,France,Professionnel,2024-03-23
+211,Eugène-Emmanuel Marion,Samson,France,Particulier,2026-03-13
+212,Emmanuel Leleu,Barthelemydan,France,Particulier,2025-12-17
+213,Margot-Margaux Fernandes,Mercierdan,France,Professionnel,2025-03-30
+214,Guillaume Maury de Benard,Legrand-la-Forêt,France,Particulier,2025-04-21
+215,Antoine Tessier,Garnier,France,Professionnel,2025-11-07
+216,Thibault Valentin,Jacobdan,France,Professionnel,2025-08-29
+217,Maurice Masse,Lebrun,France,Professionnel,2025-09-25
+218,Clémence de Lebreton,Sainte MichèleBourg,France,Professionnel,2025-06-06
+219,Alphonse Hoarau,Navarro-les-Bains,France,Professionnel,2025-01-03
+220,Léon Lejeune Le Potier,Roux-sur-Lefort,France,Professionnel,2025-11-10
+221,Jacques Gauthier,Potiernec,France,Particulier,2024-10-08
+222,Clémence Le Roux de Guillon,Marty,France,Particulier,2024-11-06
+223,Christelle Valentin,Sainte Gabriellenec,France,Professionnel,2025-11-06
+224,Charlotte Leconte,Morinnec,France,Particulier,2025-06-11
+225,Jules Ruiz,Benoit,France,Particulier,2024-12-10
+226,Élise Jean,Meyer,France,Particulier,2024-02-24
+227,Philippe Pires,RoussetVille,France,Professionnel,2025-11-26
+228,Christelle Godard du Brunet,Arnaud,France,Particulier,2026-05-31
+229,Danielle Mace du Bertrand,Marchal-sur-Mer,France,Particulier,2026-10-29
+230,Lorraine Chrétien du Rey,Dupuis-la-Forêt,France,Professionnel,2026-10-25
+231,Élise Tessier,Besnard-sur-Pinto,France,Particulier,2026-03-24
+232,Camille Evrard,Renard-sur-Mer,France,Particulier,2026-04-28
+233,Gilbert Roux,GuichardBourg,France,Particulier,2026-01-19
+234,Chantal Le Perez,Maillard,France,Particulier,2025-04-07
+235,Claudine du Robin,Lebreton,France,Particulier,2026-07-28
+236,Marc Vincent,Gaudinboeuf,France,Particulier,2024-08-16
+237,Julien Hubert,Sainte Eugène,France,Particulier,2026-06-08
+238,Claudine Dos Santos,Sainte Véronique,France,Professionnel,2025-05-02
+239,Noël Pons,Thomas-sur-Chevalier,France,Particulier,2023-12-22
+240,Denis du Masson,Gomez,France,Particulier,2024-10-27
+241,Georges Humbert,Albert-sur-Andre,France,Particulier,2024-04-01
+242,Agnès Lefort,Bruneau-sur-Mer,France,Particulier,2026-01-27
+243,Marcel Martin Le Guillot,Delattre-sur-Lemoine,France,Professionnel,2025-11-29
+244,Rémy Alves,Saint Améliedan,France,Professionnel,2024-01-18
+245,Michelle Fleury,Sainte Simone,France,Professionnel,2024-02-14
+246,Vincent Techer-Duval,Guyon-sur-Boulay,France,Particulier,2024-11-30
+247,Joseph Morvan,Weiss,France,Professionnel,2024-06-10
+248,Valentine Lefort,Dufour,France,Particulier,2024-02-09
+249,Alex Cousin,Bertrand,France,Professionnel,2026-04-17
+250,Hugues Ruiz,Chauvindan,France,Professionnel,2024-09-04
+251,Guy Le Valette,Sainte Richard,France,Particulier,2024-04-16
+252,Renée Alexandre,Collinboeuf,France,Professionnel,2026-11-03
+253,Zoé Tessier,Da CostaBourg,France,Professionnel,2026-02-05
+254,Martin Marion,Morvan,France,Professionnel,2024-10-18
+255,Augustin Millet,Schneider,France,Particulier,2025-04-03
+256,Danielle Blot,Martydan,France,Particulier,2024-01-17
+257,Renée Paris,Saint Marguerite,France,Professionnel,2025-10-30
+258,Constance Martinez,Raynaud,France,Particulier,2025-12-14
+259,Alexandria Marchand,Saint Renéeboeuf,France,Particulier,2025-01-01
+260,Alexandria-Colette Potier,Lemaîtreboeuf,France,Particulier,2025-04-01
+261,Sébastien Dos Santos,Poulainnec,France,Professionnel,2024-11-10
+262,Gérard-Bertrand Michel,Didier,France,Particulier,2025-06-21
+263,Célina Charles-Becker,Fischer,France,Professionnel,2025-04-04
+264,Louise Lemonnier du Bourgeois,Saint DominiqueBourg,France,Particulier,2025-04-10
+265,Aurore Normand,Martineau,France,Particulier,2024-12-16
+266,Robert Allard,Ribeiro,France,Professionnel,2026-06-22
+267,Jules Grégoire,Rivière,France,Professionnel,2026-11-15
+268,Georges Teixeira,Sainte Françoise,France,Particulier,2025-08-20
+269,Christelle Raymond,Saint Thierrynec,France,Professionnel,2026-12-01
+270,Olivie Lecoq,BruneauBourg,France,Professionnel,2024-04-17
+271,Arnaude Lebreton,Bazinboeuf,France,Particulier,2024-04-20
+272,Édith Lecoq-Dumont,GaudinVille,France,Professionnel,2026-05-31
+273,Colette Le Gaillard,Breton,France,Particulier,2026-09-21
+274,Jérôme Paul-Jacquet,Sainte Louis-la-Forêt,France,Particulier,2024-04-17
+275,Thibault Joubert de Gaudin,Allain,France,Professionnel,2026-09-29
+276,Émile Delmas,Fouquet-sur-Texier,France,Particulier,2024-12-06
+277,Alice-Alix Faure,Sainte Manon,France,Particulier,2024-07-20
+278,Patricia-Alix Mahe,Charpentier-la-Forêt,France,Particulier,2025-05-14
+279,Lucy De Sousa,Saint Huguesdan,France,Professionnel,2025-03-01
+280,Emmanuelle Leblanc,Meunier-sur-Bouvier,France,Professionnel,2026-07-03
+281,Marie Alexandre,Samson,France,Particulier,2025-01-11
+282,Catherine Julien-Guillot,Rivière-la-Forêt,France,Professionnel,2025-04-07
+283,Benoît Girard,Jacob,France,Particulier,2026-07-06
+284,Jeanne Leroux,Verdier,France,Professionnel,2026-01-30
+285,Édouard du Buisson,Didier-la-Forêt,France,Professionnel,2025-05-30
+286,Louis Bodin,Guillot-sur-Mer,France,Professionnel,2025-09-01
+287,André Carre,Godarddan,France,Particulier,2024-10-10
+288,Bernard Perret,Aubry,France,Particulier,2026-02-06
+289,Mathilde Lambert,Roux-sur-Mer,France,Professionnel,2025-01-02
+290,Auguste Collin du Salmon,GuyotBourg,France,Professionnel,2024-04-21
+291,Louis Besson,Pascal,France,Particulier,2026-09-26
+292,Eugène Marion,MaréchalVille,France,Particulier,2024-01-20
+293,Jacques Reynaud,Pineau-les-Bains,France,Professionnel,2025-09-26
+294,Christine Le Raymond,Goncalves,France,Particulier,2025-02-04
+295,Lucy Allain Le Guillou,Rossidan,France,Professionnel,2026-01-16
+296,Noël Durand Le Rémy,Sainte Isabelle-la-Forêt,France,Particulier,2026-04-23
+297,Théophile Reynaud,Bègue,France,Professionnel,2026-04-08
+298,Henriette-Anastasie Guillon,Picardnec,France,Professionnel,2024-05-11
+299,Alfred Baudry-Bonnin,Saint Alfreddan,France,Particulier,2024-11-09
+300,Lucas Blot,Bouchet,France,Particulier,2025-06-03
+301,Sylvie Guyon de Munoz,Paul,France,Particulier,2024-07-16
+302,Valentine Laine,Bouvier-les-Bains,France,Particulier,2025-04-18
+303,Marianne Morvan-Monnier,Bourdon,France,Particulier,2025-05-15
+304,Guillaume Pascal-Léger,Léger,France,Professionnel,2026-03-26
+305,Patrick Le Voisin,Vaillant,France,Particulier,2026-09-20
+306,Guy-Charles Baudry,Gilletnec,France,Professionnel,2026-05-16
+307,William Dupont,Delannoy,France,Particulier,2024-02-26
+308,Joséphine Letellier,Benoit-sur-Mer,France,Particulier,2026-05-27
+309,Roger-Grégoire Dos Santos,Saint PatrickVille,France,Professionnel,2025-12-05
+310,Hélène de la Roux,Sainte Vincentdan,France,Professionnel,2024-03-21
+311,Adrien Dias,Cordier,France,Particulier,2025-11-16
+312,Valentine Gilles,Boulay,France,Professionnel,2026-10-23
+313,Louise Imbert,Saint Manon,France,Particulier,2025-08-22
+314,Alex Roger-Delattre,Da Silva,France,Particulier,2026-11-28
+315,Virginie Lemoine,Morel,France,Particulier,2023-12-12
+316,Catherine-Margaret Jacquet,Clercdan,France,Professionnel,2026-08-02
+317,Philippe Bigot,Olivier,France,Professionnel,2026-05-06
+318,Corinne Foucher,Jourdan-la-Forêt,France,Particulier,2026-01-27
+319,Jean Collet,Parent-sur-Boulay,France,Particulier,2024-06-30
+320,Océane Launay Le Fernandez,LarocheBourg,France,Particulier,2024-06-21
+321,Olivier Breton,Robert,France,Particulier,2024-09-12
+322,Maurice Chrétien-Da Costa,Hernandez,France,Professionnel,2025-08-31
+323,Adrienne-Josette Guibert,Jacquot,France,Particulier,2024-08-16
+324,Nicolas Le Gall,Lebon,France,Particulier,2025-12-22
+325,Charles Riou Le Tessier,Louis-sur-Vasseur,France,Professionnel,2026-10-16
+326,Colette De Sousa,Besson-sur-Legros,France,Professionnel,2026-01-09
+327,Gabrielle Ledoux,Bazin,France,Particulier,2026-03-08
+328,Rémy Cohen,Fischerboeuf,France,Professionnel,2024-02-25
+329,Cécile-Anne Lévy,Renaud-les-Bains,France,Particulier,2024-05-30
+330,Simone de Bazin,Wagner,France,Particulier,2025-09-01
+331,Pierre Cohen,Sainte Gilles,France,Professionnel,2025-06-16
+332,Andrée Vaillant,Maillet-la-Forêt,France,Particulier,2026-02-01
+333,Joséphine Bernard,Delorme,France,Professionnel,2024-02-20
+334,Marie Bonnin,Saint Danieldan,France,Particulier,2024-01-05
+335,Édith Lecoq,Gosselin,France,Particulier,2025-11-04
+336,Michelle Weber,Hoareaunec,France,Professionnel,2024-02-27
+337,Christiane Guibert-Lévêque,Saint Élisenec,France,Professionnel,2025-07-03
+338,Adrien Boulay-Simon,Barthelemy,France,Professionnel,2025-12-09
+339,Pauline Rossi-Gillet,Hoarau,France,Particulier,2025-04-19
+340,Guillaume Roche,Saint Suzannenec,France,Particulier,2025-10-05
+341,Georges Leclerc,Saint JeannineVille,France,Particulier,2025-04-04
+342,Gérard Traore,Sainte Brigitte,France,Particulier,2024-08-14
+343,Antoine de la Gaudin,Rey,France,Professionnel,2026-05-14
+344,Margaud-Margot Gomez,Meunier,France,Professionnel,2026-11-16
+345,Geneviève du Ribeiro,Bonnet,France,Professionnel,2025-08-03
+346,Diane-Pénélope Berthelot,Rousseauboeuf,France,Particulier,2026-09-28
+347,Margaud Grenier,Lejeune-les-Bains,France,Professionnel,2024-10-25
+348,René Reynaud,Jean,France,Professionnel,2024-10-26
+349,Nicolas Boyer,Pasquiernec,France,Professionnel,2025-08-03
+350,Léon Berger,Martins,France,Professionnel,2024-11-27
+351,Maurice Lemaître,Saint Bernard-la-Forêt,France,Particulier,2025-01-18
+352,Alice Legrand de la Samson,Ramos-sur-Leconte,France,Particulier,2025-08-05
+353,Françoise Le Roux,Garcia,France,Professionnel,2024-07-21
+354,Charles du Berger,Fischer-sur-Martins,France,Particulier,2025-02-08
+355,Robert Lebrun-Diallo,Gillet,France,Professionnel,2025-04-26
+356,Manon Bertin,Blanchet,France,Particulier,2026-07-26
+357,Capucine Mace,Samsonboeuf,France,Particulier,2026-08-30
+358,Margaux Pasquier,Saint Nicole,France,Professionnel,2024-05-09
+359,Robert-Stéphane Delorme,Collet-les-Bains,France,Professionnel,2024-07-04
+360,Laurent Colas-Moulin,Diasboeuf,France,Professionnel,2024-09-09
+361,Victoire Jacques,Peron,France,Professionnel,2026-04-21
+362,Daniel Fouquet,Camus-les-Bains,France,Particulier,2026-09-01
+363,Anne Hardy-Fontaine,Saint PauletteVille,France,Professionnel,2025-02-25
+364,Arthur Neveu-Fernandes,Saint Corinne,France,Particulier,2025-04-14
+365,Thierry Diaz,Guillet-sur-Delmas,France,Professionnel,2025-05-19
+366,René Courtois,RichardVille,France,Particulier,2025-07-04
+367,René-Guy Durand,Rochernec,France,Professionnel,2026-05-03
+368,Bernard Pereira,Gérard-sur-Mer,France,Particulier,2024-06-29
+369,Jeannine Le Da Costa,Chevalierboeuf,France,Particulier,2026-10-18
+370,Jacqueline Grenier,Ribeiro,France,Professionnel,2025-12-20
+371,Victor Delahaye,Saint Anne,France,Professionnel,2025-01-20
+372,Thérèse Lefèvre-Diaz,Saint Émile,France,Particulier,2025-06-01
+373,Margot Moreno,Saint Michel-sur-Mer,France,Professionnel,2026-08-15
+374,Thérèse-Laetitia Lambert,Sainte ÉmilieVille,France,Professionnel,2024-06-15
+375,Agnès Guillaume,Meunier-sur-Chrétien,France,Particulier,2026-05-19
+376,Astrid Ribeiro,Thibault,France,Professionnel,2024-08-21
+377,Margot Jacob,Lagarde,France,Professionnel,2026-02-02
+378,Marie de Perrin,GrondinBourg,France,Professionnel,2024-12-09
+379,Nicole Becker Le Martinez,Lebreton,France,Professionnel,2025-05-22
+380,Michelle Lesage,Bazin,France,Professionnel,2025-09-04
+381,Aurélie Leleu,Collet-sur-Hoarau,France,Professionnel,2026-01-21
+382,Grégoire Brunet,Mendès-les-Bains,France,Particulier,2026-02-19
+383,Maryse Gautier,Saint Thibaultdan,France,Particulier,2024-12-30
+384,Bernard-Christophe Fernandez,Perret,France,Professionnel,2025-04-06
+385,Odette Henry-Michel,Sainte FrançoiseBourg,France,Professionnel,2025-09-16
+386,Nathalie Richard,Pasquier,France,Particulier,2025-01-30
+387,Roger Berger,Dijoux-sur-Roy,France,Professionnel,2025-12-22
+388,Daniel Royer,Royer,France,Professionnel,2025-05-25
+389,Émile Gay,De Oliveira,France,Particulier,2024-10-25
+390,Jules Deschamps,Mace,France,Professionnel,2025-10-17
+391,Élodie Albert de Dufour,Robert,France,Professionnel,2026-10-06
+392,Monique Boulanger,Danielnec,France,Particulier,2026-05-13
+393,Christiane Ribeiro Le Marion,Voisin,France,Professionnel,2024-11-10
+394,Margaud Klein,Bruneau-sur-Mer,France,Professionnel,2024-11-23
+395,Louis-Jules Noël,Bourgeois-sur-Allain,France,Professionnel,2026-11-29
+396,Zacharie Lecoq,Micheldan,France,Professionnel,2026-09-30
+397,Matthieu Le Jacquot,Sainte Margotdan,France,Professionnel,2024-05-02
+398,Georges Fleury de la Auger,HoareauBourg,France,Particulier,2025-04-07
+399,Valentine Guillon du Joubert,Jacquotnec,France,Professionnel,2025-07-19
+400,Aurélie Nicolas,Descamps,France,Particulier,2025-11-29
+401,Tristan Raymond,Sainte Odette,France,Particulier,2024-11-29
+402,Catherine Dubois,Sainte Matthieu-sur-Mer,France,Professionnel,2025-04-03
+403,Susan Leleu,Blot-sur-Charrier,France,Professionnel,2024-05-15
+404,Olivier Duval,Legros,France,Particulier,2026-09-05
+405,Bertrand Chauveau,Lévêque,France,Particulier,2024-11-07
+406,Emmanuelle Dijoux,Lévêquedan,France,Professionnel,2024-03-17
+407,Margaud Mercier,Bertrand,France,Particulier,2026-05-07
+408,Alain Le Goff,Saint Nicole-sur-Mer,France,Particulier,2025-06-19
+409,Constance Rémy-Vaillant,Pinto-sur-Mer,France,Particulier,2026-04-24
+410,Éric Riou,DelaunayVille,France,Particulier,2026-02-17
+411,Maurice du Perrier,Saint Lucas,France,Particulier,2024-10-02
+412,Sébastien Henry,Lemoineboeuf,France,Particulier,2024-11-23
+413,Céline Charles,Evrardboeuf,France,Professionnel,2025-09-16
+414,Nathalie Coste de Lévêque,Albert,France,Particulier,2025-10-08
+415,Thibault Maury de Maillet,Bouvier,France,Professionnel,2024-04-09
+416,Bertrand Vidal Le Lemonnier,Gros,France,Professionnel,2025-01-30
+417,Christine Bruneau du Briand,Coulon,France,Particulier,2025-10-28
+418,Roger Brun,Hervé-les-Bains,France,Professionnel,2024-06-24
+419,Anastasie Pelletier,Sainte Grégoire,France,Professionnel,2024-07-02
+420,Claude Guibert,Lejeunedan,France,Professionnel,2025-03-01
+421,Victoire Brun,Saint Stéphanie-sur-Mer,France,Particulier,2024-10-17
+422,Frédéric-René Hervé,Valette,France,Particulier,2025-04-16
+423,Dominique Marie,Noël-sur-Royer,France,Particulier,2026-03-30
+424,Alice Samson,Morvan-sur-Mer,France,Particulier,2026-11-20
+425,Victor Hamel,Léger,France,Professionnel,2026-07-17
+426,Maurice Charles,Fernandez,France,Particulier,2025-03-27
+427,Georges Lacroix,Lagarde-sur-Marty,France,Particulier,2026-07-02
+428,Pénélope Gaillard de la Leclerc,Lopez,France,Professionnel,2025-08-17
+429,Laurence Godard-Tanguy,Breton,France,Particulier,2026-11-08
+430,William Baudry Le Buisson,Saint Odettenec,France,Particulier,2026-09-03
+431,Victor-Christophe Boutin,Menard,France,Particulier,2024-05-10
+432,Jeanne Samson,Camus-les-Bains,France,Professionnel,2025-08-25
+433,Thomas-Marc Mallet,SanchezBourg,France,Particulier,2025-02-15
+434,Julien-Michel Coulon,Blin,France,Professionnel,2023-12-04
+435,Michel Bousquet,Andre,France,Professionnel,2026-04-22
+436,Gabrielle Gilbert,Costa,France,Professionnel,2024-09-21
+437,Jean Lévy de la Moreno,Le GoffVille,France,Professionnel,2024-01-21
+438,Agnès Denis,Besnard,France,Professionnel,2025-04-15
+439,Émilie Lagarde,Delahaye,France,Particulier,2024-10-27
+440,Benjamin-Victor Alves,Perez,France,Professionnel,2025-01-12
+441,André Delaunay,Pages,France,Professionnel,2026-01-06
+442,Marcel Bègue-Robin,Saint Marceldan,France,Professionnel,2024-02-25
+443,Hélène-Simone Petit,Sainte Thérèse,France,Particulier,2024-04-12
+444,Christelle Martel,Saint AliceBourg,France,Professionnel,2026-02-09
+445,Bernard Bouvier,Ribeiro,France,Professionnel,2024-04-30
+446,Tristan Labbé,Muller,France,Particulier,2025-07-05
+447,Thibault Delahaye,Besnard,France,Professionnel,2024-12-20
+448,Thomas de la Bouchet,Torres-sur-Pichon,France,Professionnel,2026-07-01
+449,Benoît Joly,Sainte Adèlenec,France,Particulier,2024-11-10
+450,Gérard Baron,Saint Françoise-la-Forêt,France,Professionnel,2026-04-03
+451,Vincent Hernandez,Paul,France,Particulier,2025-09-27
+452,Louis Le Imbert,Saint Clémence,France,Professionnel,2025-01-27
+453,Paul Diaz-Valentin,Saint Agnèsboeuf,France,Professionnel,2024-04-24
+454,Paulette-Mathilde Morvan,Ledoux,France,Professionnel,2025-05-01
+455,Alain Coste,Saint Rémy-sur-Mer,France,Particulier,2024-01-14
+456,Louis Guillou,Techer,France,Particulier,2026-01-21
+457,Pauline Boutin,Perez-les-Bains,France,Particulier,2024-10-01
+458,Augustin Gros de la Meyer,Milletnec,France,Particulier,2025-09-04
+459,Honoré Rocher,Chauveau-sur-Mer,France,Professionnel,2024-02-03
+460,Martin Ferreira,RaymondVille,France,Particulier,2024-11-04
+461,Charles Richard,Boutin,France,Particulier,2023-12-14
+462,Marie Barbe,Mace-la-Forêt,France,Particulier,2024-06-01
+463,Grégoire Peron,Saint Xaviernec,France,Professionnel,2024-09-25
+464,Gilles Mendès,Techer-sur-Garnier,France,Professionnel,2025-05-28
+465,Maryse de Didier,Brun-sur-Tessier,France,Professionnel,2024-05-22
+466,Sébastien Parent,Saint NicoleVille,France,Professionnel,2024-01-19
+467,Gérard Lambert,Marchalnec,France,Professionnel,2026-09-05
+468,Alfred Lenoir,Hubertboeuf,France,Particulier,2024-08-30
+469,Laetitia Garnier,Guichard-sur-Mathieu,France,Particulier,2025-06-04
+470,Emmanuel Hubert,Lambertnec,France,Professionnel,2024-02-15
+471,Lorraine Becker,Millet,France,Professionnel,2024-03-05
+472,Adrienne Tessier,Klein,France,Particulier,2025-08-10
+473,Thierry Berger du Tessier,Teixeira-sur-Leleu,France,Professionnel,2026-03-31
+474,Jacqueline Fernandes-Robert,Laurent-sur-Mer,France,Professionnel,2025-07-17
+475,Jacques Martin,Gallet-la-Forêt,France,Particulier,2024-03-24
+476,Inès du Marin,Saint Michèle,France,Professionnel,2024-10-03
+477,Gabriel Dijoux,Bonninboeuf,France,Professionnel,2025-04-17
+478,Stéphane Gauthier,Lucasnec,France,Professionnel,2024-02-22
+479,Anne-Renée Dupré,Gomez,France,Professionnel,2024-10-16
+480,Nathalie Bonnin,Prévost,France,Particulier,2025-04-11
+481,Auguste Renaud-Dufour,Nicolas-sur-Meyer,France,Professionnel,2024-03-26
+482,Suzanne Bouvier,Mathieuboeuf,France,Particulier,2026-10-24
+483,Maurice Le Barthelemy,Mathieu,France,Professionnel,2024-03-10
+484,Thibaut Fournier de la Millet,Robin,France,Professionnel,2026-01-19
+485,Nicole Blanchet,Sainte Raymond,France,Professionnel,2026-05-18
+486,Alexandre Lebon,Berthelot-sur-Mer,France,Particulier,2024-03-14
+487,Daniel Rivière,Saint Véronique,France,Professionnel,2026-04-05
+488,Christophe Philippe-Maréchal,Torres,France,Professionnel,2025-10-22
+489,Stéphane Coste,Sanchez,France,Professionnel,2023-12-25
+490,Eugène Imbert,RodriguezBourg,France,Particulier,2026-08-19
+491,Chantal Dupont,Girard-les-Bains,France,Professionnel,2026-09-09
+492,Nicole Mahe,Sainte Maggie,France,Particulier,2025-03-13
+493,Frédérique Lemoine,Guyot,France,Particulier,2025-04-03
+494,Alfred Bonneau,Chauvet-sur-Moulin,France,Professionnel,2025-11-10
+495,Olivie Dias,BonnetBourg,France,Particulier,2024-10-03
+496,Marc Bourgeois,MenardVille,France,Particulier,2026-11-20
+497,Valentine Devaux,Barreboeuf,France,Professionnel,2025-01-30
+498,Alexandre Julien,Vasseur-sur-Martinez,France,Particulier,2026-08-09
+499,Antoine-Noël Laporte,Gosselin,France,Professionnel,2025-09-02
+500,Édouard Roussel-Hoarau,Da Costa,France,Particulier,2025-07-08

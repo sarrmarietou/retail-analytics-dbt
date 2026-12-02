@@ -1,0 +1,17 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Fichiers temporaires dbt
+retail_analytics/target/
+retail_analytics/dbt_packages/
+retail_analytics/logs/
+
+# Bases de données locales
+*.duckdb
+*.duckdb.wal
+
+# Fichiers système Mac
+.DS_Store
+logs/
